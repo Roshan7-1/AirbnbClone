@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌐 Global layout */
+body {
+  @apply bg-white text-gray-800 antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🏠 Centered Airbnb container */
+.container {
+  @apply mx-auto max-w-screen-xl px-6;
+}
+/* 🎨 Primary Airbnb color */
+.bg-primary {
+  @apply bg-rose-500;
+}
+
+.text-primary {
+  @apply text-rose-500;
+}
+
+.border-primary {
+  @apply border-rose-500;
+}
+
+/* 🔘 Primary button */
+.btn-primary {
+  @apply bg-rose-500 text-white px-6 py-2 rounded-xl hover:bg-rose-600 transition;
+}
+
+/* 🧾 Inputs */
+input, textarea, select {
+  @apply w-full border rounded-xl px-3 py-2 outline-none focus:ring-2 focus:ring-rose-500;
+}
+
+/* 🖱️ Smooth transitions */
+button {
+  @apply transition duration-200;
+}
+
+/* ❌ Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

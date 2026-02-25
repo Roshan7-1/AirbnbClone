@@ -1,0 +1,76 @@
+export const places = [
+  {
+    title: "Flat in Arpora",
+    location: "Goa",
+    price: 5194,
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+  },
+  {
+    title: "Flat in Calangute",
+    location: "Goa",
+    price: 2737,
+    rating: 4.83,
+    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+  },
+  {
+    title: "Hotel in Morjim",
+    location: "Goa",
+    price: 2618,
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+  },
+  {
+    title: "Villa in Mumbai",
+    location: "Mumbai",
+    price: 6700,
+    rating: 4.8,
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+  },
+  {
+    title: "Apartment in Bangalore",
+    location: "Bangalore",
+    price: 4500,
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1599423300746-b62533397364",
+  },
+  {
+    title: "Home in Jaipur",
+    location: "Jaipur",
+    price: 3901,
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+  },
+  {
+    title: "Stay in Nashik",
+    location: "Nashik",
+    price: 7660,
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1598228723793-52759bba239c",
+  },
+
+    {
+    title: "Flat in Arpora",
+    price: "5,194",
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
+  },
+  {
+    title: "Apartment in Candolim",
+    price: "6,845",
+    rating: 4.92,
+    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+  },
+  {
+    title: "Villa in Mumbai",
+    price: "6,700",
+    rating: 4.8,
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+  },
+  {
+    title: "Room in Bandra West",
+    price: "7,875",
+    rating: 4.96,
+    image: "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+  },
+];
